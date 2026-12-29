@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Varunsh2450/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Varunsh2450/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Varunsh2450/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0500-keyboard-row](https://github.com/Varunsh2450/DSA/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/Varunsh2450/DSA/tree/master/0575-distribute-candies) |
 | [0713-subarray-product-less-than-k](https://github.com/Varunsh2450/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Varunsh2450/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Varunsh2450/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Varunsh2450/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Varunsh2450/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0500-keyboard-row](https://github.com/Varunsh2450/DSA/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/Varunsh2450/DSA/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/Varunsh2450/DSA/tree/master/0575-distribute-candies) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Varunsh2450/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Varunsh2450/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Varunsh2450/DSA/tree/master/0058-length-of-last-word) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Varunsh2450/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0500-keyboard-row](https://github.com/Varunsh2450/DSA/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/Varunsh2450/DSA/tree/master/0567-permutation-in-string) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/Varunsh2450/DSA/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 ## Two Pointers
