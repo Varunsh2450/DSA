@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Varunsh2450/DSA/tree/master/0575-distribute-candies) |
 | [0713-subarray-product-less-than-k](https://github.com/Varunsh2450/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Varunsh2450/DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [1089-duplicate-zeros](https://github.com/Varunsh2450/DSA/tree/master/1089-duplicate-zeros) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Varunsh2450/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Varunsh2450/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Varunsh2450/DSA/tree/master/2094-finding-3-digit-even-numbers) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Varunsh2450/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Varunsh2450/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0567-permutation-in-string](https://github.com/Varunsh2450/DSA/tree/master/0567-permutation-in-string) |
+| [1089-duplicate-zeros](https://github.com/Varunsh2450/DSA/tree/master/1089-duplicate-zeros) |
 ## Sorting
 |  |
 | ------- |
